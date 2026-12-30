@@ -1,0 +1,11 @@
+# Environment files & local secrets
+.env
+.env.*
+*.key
+*.pem
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
